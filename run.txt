@@ -1,0 +1,4 @@
+python feature_extraction.py
+python train_model.py
+python predict_image.py
+python realtime_predict.py (webcam will be opened)
